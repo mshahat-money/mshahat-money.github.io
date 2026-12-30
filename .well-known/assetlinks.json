@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.mshahatmoney.moneyapp",
+        "sha256_cert_fingerprints": ["05:67:3E:F5:4C:19:E7:E3:F3:AB:88:AE:D3:54:8E:AA:26:C3:28:2C:41:D9:20:FB:50:A6:81:64:8F:DF:E8:97"]
+      }
+    }]
